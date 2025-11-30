@@ -1,0 +1,22 @@
+Zadanie 1
+
+try służy do umieszczania kodu, w który może być błąd.
+
+catch służy do przechwycenia błędu, jeśli taki wystąpi.
+
+finally wykonuje się zawsze, niezależnie od błędu.
+Używamy go zwykle do zamykania różnych zasobów, np. plików.
+
+
+Zadanie 2
+
+Dziedziczenie polega na tym, że jedna klasa przejmuje pola i metody z innej klasy.
+Dzięki dziedziczeniu nie musimy powtarzać tego samego kodu.
+Ułatwia to rozbudowę programu, bo możemy rozszerzać istniejące klasy.
+
+Zadanie 3
+
+Tablica ma stały rozmiar i nie można go zmienić.
+ArrayList może zmieniać rozmiar, możemy dodawać i usuwać elementy.
+Tablicy używamy, gdy znamy liczbę elementów.
+ArrayList, gdy ta liczba może się zmieniać.
